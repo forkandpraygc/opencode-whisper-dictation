@@ -1,5 +1,7 @@
 # Голосовая диктовка для OpenCode Desktop
 
+![opencode-whisper-dictation banner](assets/banner.png)
+
 Диктуйте в поле ввода OpenCode с помощью HTTP-сервиса распознавания речи (совместимого с Whisper), который вы запускаете сами.
 
 - **Удерживайте `Ctrl+Shift+Space`** (на macOS `Cmd+Shift+Space`) в поле ввода, говорите, отпустите: текст вставится в позицию курсора.

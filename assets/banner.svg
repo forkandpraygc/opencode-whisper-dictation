@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="opencode-whisper-dictation banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#141719"/>
+      <stop offset="0.52" stop-color="#0d0f10"/>
+      <stop offset="1" stop-color="#090a0b"/>
+    </linearGradient>
+    <radialGradient id="mintGlow" cx="0.78" cy="0.36" r="0.5">
+      <stop offset="0" stop-color="#8ee6d0" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#8ee6d0" stop-opacity="0.045"/>
+      <stop offset="1" stop-color="#8ee6d0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolGlow" cx="0.08" cy="0.88" r="0.55">
+      <stop offset="0" stop-color="#7698fd" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7698fd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#ffffff" opacity="0.055"/>
+    </pattern>
+    <linearGradient id="card" x1="760" y1="110" x2="1210" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#191c1f"/>
+      <stop offset="1" stop-color="#111315"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22262a"/>
+      <stop offset="1" stop-color="#0e1011"/>
+    </linearGradient>
+    <linearGradient id="button" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf9f3"/>
+      <stop offset="1" stop-color="#e6e1d4"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="keyShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="752" y="106" width="472" height="432" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#dots)"/>
+  <rect width="1280" height="640" fill="url(#mintGlow)"/>
+  <rect width="1280" height="640" fill="url(#coolGlow)"/>
+  <rect x="0.5" y="0.5" width="1279" height="639" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
+
+  <!-- brand mark: mic button from the real plugin UI -->
+  <g transform="translate(64 56)">
+    <rect width="88" height="88" rx="22" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+    <g transform="translate(16 16)">
+      <rect width="56" height="56" rx="15" fill="url(#button)"/>
+      <g transform="translate(12 12) scale(2)" fill="none" stroke="#141618" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="5.75" y="1.75" width="4.5" height="7.5" rx="2.25"/>
+        <path d="M3.25 7.25a4.75 4.75 0 0 0 9.5 0"/>
+        <path d="M8 12v2.25"/>
+      </g>
+    </g>
+    <circle cx="70" cy="18" r="7" fill="#e5484d" stroke="#111315" stroke-width="2"/>
+  </g>
+
+  <text x="174" y="104" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="3.2" fill="#8ee6d0">OPENCODE PLUGIN</text>
+  <text x="174" y="128" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="500" letter-spacing="0.4" fill="#8e9297">OpenCode Desktop · Self-hosted Whisper</text>
+
+  <text x="62" y="242" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.8" fill="#f4f1e8">opencode-whisper-dictation</text>
+
+  <text x="64" y="298" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="400" fill="#b9bcc0">Hold a shortcut or click the microphone. Speak — your words</text>
+  <text x="64" y="330" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="400" fill="#b9bcc0">land right at the cursor.</text>
+
+  <g font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="500">
+    <rect x="64" y="366" width="204" height="40" rx="20" fill="#16191b" stroke="#2a2e31"/>
+    <circle cx="86" cy="386" r="5" fill="#8ee6d0"/>
+    <text x="100" y="392" fill="#d8d6cf">Self-hosted Whisper</text>
+
+    <rect x="282" y="366" width="176" height="40" rx="20" fill="#16191b" stroke="#2a2e31"/>
+    <circle cx="304" cy="386" r="5" fill="#f2efe6"/>
+    <text x="318" y="392" fill="#d8d6cf">Local-first audio</text>
+
+    <rect x="472" y="366" width="186" height="40" rx="20" fill="#16191b" stroke="#2a2e31"/>
+    <circle cx="494" cy="386" r="5" fill="#8ab4f8"/>
+    <text x="508" y="392" fill="#d8d6cf">Insert at cursor</text>
+  </g>
+
+  <text x="64" y="570" font-family="'Cascadia Code', Consolas, monospace" font-size="16" fill="#7f8489">github.com/forkandpraygc/opencode-whisper-dictation</text>
+
+  <!-- real UI card -->
+  <g filter="url(#softShadow)">
+    <rect x="752" y="106" width="472" height="432" rx="28" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#cardClip)">
+    <circle cx="1190" cy="140" r="190" fill="#8ee6d0" opacity="0.055"/>
+    <circle cx="786" cy="142" r="5" fill="#3d4145"/>
+    <circle cx="804" cy="142" r="5" fill="#3d4145"/>
+    <circle cx="822" cy="142" r="5" fill="#3d4145"/>
+    <rect x="1086" y="130" width="106" height="24" rx="12" fill="#1b1e20" stroke="#2e3235"/>
+    <circle cx="1102" cy="142" r="4" fill="#8ee6d0"/>
+    <text x="1114" y="147" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500" fill="#a8abae">Actual UI</text>
+
+    <text x="784" y="186" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="600" fill="#f1eee6">Mic button next to Send</text>
+    <text x="784" y="212" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="400" fill="#9da1a5">Click to start or stop dictation. Esc cancels.</text>
+
+    <!-- frame with the real screenshot crop -->
+    <rect x="780" y="234" width="416" height="156" rx="16" fill="#17191b" stroke="#2c3033" stroke-width="1.2"/>
+    <image x="838" y="254" width="300" height="112" href="data:image/png;base64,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" preserveAspectRatio="xMidYMid meet" image-rendering="optimizeSpeed"/>
+    <rect x="890" y="258" width="62" height="62" rx="16" fill="none" stroke="#8ee6d0" stroke-width="2.2" opacity="0.95"/>
+
+    <g font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" fill="#9da1a5">
+      <circle cx="788" cy="414" r="4" fill="#8ee6d0"/>
+      <text x="800" y="419">Real screenshot from OpenCode Desktop 2.5.1</text>
+    </g>
+
+    <rect x="780" y="442" width="416" height="1" fill="#ffffff" opacity="0.08"/>
+
+    <!-- shortcut keycaps -->
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="500" fill="#dedbd2" text-anchor="middle">
+      <g filter="url(#keyShadow)">
+        <rect x="784" y="464" width="48" height="32" rx="8" fill="#1e2225" stroke="#3a3f43"/>
+        <rect x="840" y="464" width="62" height="32" rx="8" fill="#1e2225" stroke="#3a3f43"/>
+        <rect x="910" y="464" width="64" height="32" rx="8" fill="#1e2225" stroke="#3a3f43"/>
+      </g>
+      <text x="808" y="485">Ctrl</text>
+      <text x="871" y="485">Shift</text>
+      <text x="942" y="485">Space</text>
+    </g>
+    <text x="990" y="485" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="500" fill="#b8bcc0">Hold to dictate</text>
+    <text x="784" y="520" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#7f858a">Release to insert · click the mic to toggle · works only in the prompt</text>
+  </g>
+</svg>

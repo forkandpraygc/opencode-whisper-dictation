@@ -1,5 +1,7 @@
 # Whisper Voice Dictation for OpenCode Desktop
 
+![opencode-whisper-dictation banner](assets/banner.png)
+
 Dictate into the OpenCode prompt using a speech-to-text (Whisper-compatible) HTTP service that you run yourself.
 
 - **Hold `Ctrl+Shift+Space`** (`Cmd+Shift+Space` on macOS) in the prompt, speak, release: the transcript is inserted at the cursor.
