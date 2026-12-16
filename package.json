@@ -1,0 +1,44 @@
+{
+  "name": "opencode-whisper-dictation",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Voice dictation for OpenCode Desktop: hold a shortcut or click the mic button, speak, and get the transcript inserted at the cursor. Uses your own self-hosted Whisper server.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "whisper",
+    "speech-to-text",
+    "dictation",
+    "voice"
+  ],
+  "type": "module",
+  "exports": {
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.ru.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "watch": "vite build --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "bun run typecheck && bun run test && bun run build"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.5.1",
+    "effect": "4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "electron": "^38.0.0",
+    "solid-js": "^1.9.21",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-solid": "^2.11.17",
+    "vitest": "^5.1.2"
+  }
+}
